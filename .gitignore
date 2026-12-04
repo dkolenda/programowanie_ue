@@ -1,0 +1,78 @@
+# ===== Unreal Engine - pliki generowane =====
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+# Build - ignoruj wszystko poza ikonami i PakBlacklist
+Build/*
+!Build/*/
+Build/*/**
+!Build/*/PakBlacklist*.txt
+!Build/**/*.ico
+
+# Pluginy - te same foldery generowane
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# Pliki tymczasowe / zrzuty
+*.uasset.tmp
+*.dmp
+
+# Paczki / zbudowana gra
+Packaged/
+*.pak
+*.ucas
+*.utoc
+
+# ===== Pliki projektu IDE (generowane przez UE) =====
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.code-workspace
+.vs/
+.idea/
+*.xcworkspace
+*.xcodeproj
+
+# VS Code - zachowaj wlasne launch/tasks, ignoruj pliki generowane przez UE
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+
+# ===== Kompilacja C++ =====
+*.slo
+*.lo
+*.o
+*.gch
+*.pch
+*.so
+*.dylib
+*.dll
+*.lib
+*.a
+*.la
+*.exe
+*.out
+*.app
+*.ipa
+*.pdb
+*.ilk
+*.exp
+*.target
+*.modules
+*.patch_*
+
+# Live Coding / Hot Reload
+*.hot-reload-*
+*.LiveCodingInfo
+
+# ===== System =====
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log

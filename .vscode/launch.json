@@ -1,0 +1,61 @@
+{
+    "configurations": [
+        {
+            "type": "unreal",
+            "request": "launch",
+            "name": "UE: Kompiluj",
+            "action": "Compile"
+        },
+        {
+            "type": "unreal",
+            "request": "launch",
+            "name": "UE: Kompiluj i uruchom edytor",
+            "action": "OpenEditor"
+        },
+        {
+            "type": "unreal",
+            "request": "launch",
+            "name": "UE: Kompiluj i odswiez edytor (hot reload)",
+            "action": "HotReload"
+        },
+        {
+            "type": "unreal",
+            "request": "launch",
+            "name": "UE: Debuguj edytor (DebugGame)",
+            "target": "Editor",
+            "configuration": "DebugGame"
+        },
+        {
+            "type": "unreal",
+            "request": "launch",
+            "name": "UE: Debuguj edytor (Development)",
+            "target": "Editor",
+            "configuration": "Development"
+        },
+        {
+            "type": "unreal",
+            "request": "launch",
+            "name": "UE: Debuguj gre standalone (DebugGame)",
+            "target": "Game",
+            "configuration": "DebugGame"
+        },
+        {
+            "type": "unreal",
+            "request": "attach",
+            "name": "UE: Podlacz do otwartego edytora"
+        },
+        {
+            "type": "unreal",
+            "request": "launch",
+            "name": "UE: Odswiez pliki projektu",
+            "action": "GenerateProjectFiles"
+        },
+        {
+            "type": "unreal",
+            "request": "launch",
+            "name": "UE: Odswiez naglowki (UHT)",
+            "action": "Headers"
+        }
+    ],
+    "version": "0.2.0"
+}
